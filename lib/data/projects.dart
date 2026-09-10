@@ -116,7 +116,7 @@ final List<Project> projects = [
 
     ],
 
-    image: "assets/sdi.jpg",
+    image: "assets/field_force.jpeg",
     githubUrl: "",
     liveUrl: "https://drive.google.com/file/d/1anwHq7ECwOIYk50zjcbMzIIQZVr-KhJs/view?usp=drive_link",
     isPrivate: true,
@@ -132,7 +132,7 @@ final List<Project> projects = [
       "Flutter",
       "Dart",
       "MVC Architecture",
-      "REST API",
+      "Firebase",
       "Backend Integration",
       "Barcode / QR Scanner",
       "PDF Generation",
@@ -192,7 +192,7 @@ final List<Project> projects = [
     title: "Discuss App",
     subtitle: "Enterprise Messaging Platform",
     description:
-    "Built a cross-platform messaging app integrated with Odoo's Discuss module using JSON-RPC.Developed features including real-time chat, group/channel creation, file sharing, messagereactions, read receipts, edit message and message unsend. Added one-to-one and group audio/video calling. (",
+    "Built a cross-platform messaging app integrated with Odoo's Discuss module using JSON-RPC.Developed features including real-time chat, group/channel creation, file sharing, messagereactions, read receipts, edit message and message unsend. Added one-to-one and group audio/video calling.",
 
     technologies: const [
       "Flutter",
@@ -241,7 +241,7 @@ final List<Project> projects = [
       "Location-based Delivery",
     ],
 
-    image: "assets/fish.png",
+    image: "assets/fish.jpeg",
     githubUrl: "",
     liveUrl: "https://drive.google.com/file/d/1EFko1uNB-0ezKaB2pd8cwPCatSHOziD_/view?usp=drive_link",
     isPrivate: true,
