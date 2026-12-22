@@ -13,14 +13,14 @@ class CVData {
 
   static const String phone = "+8801762550211";
 
-  static const String email = "your_email@gmail.com";
+  static const String email = "shithi.roysis@gmail.com";
 
-  static const String portfolio = "https://yourportfolio.com";
+  static const String portfolio = "https://shithi498.github.io/shithi-portfolio/";
 
-  static const String github = "https://github.com/yourusername";
+  static const String github = "https://github.com/Shithi498";
 
   static const String linkedin =
-      "https://linkedin.com/in/yourusername";
+      "https://www.linkedin.com/in/shithiroy498";
 
   static const String location = "Dhaka, Bangladesh";
 

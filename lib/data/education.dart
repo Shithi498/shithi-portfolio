@@ -15,7 +15,7 @@ class Education {
 
 const List<Education> education = [
   Education(
-      company: "Narayangonj Govt. Mohila College",
+      company: "Narayanganj Govt. Mohila College",
       position: "Higher Secondary School Certificate",
       duration: "Completed 2019",
       description:

@@ -28,7 +28,14 @@ jobs:
         run: flutter pub get
 
       - name: Build Flutter Web
-        run: flutter build web --release --base-href "/shithi-portfolio/"
+        env:
+          CONTACT_API_URL: ${{ vars.CONTACT_API_URL }}
+        run: |
+          if [ -z "$CONTACT_API_URL" ]; then
+            echo "Set the CONTACT_API_URL repository variable to the deployed Worker /contact URL."
+            exit 1
+          fi
+          flutter build web --release --base-href "/shithi-portfolio/" --dart-define="CONTACT_API_URL=$CONTACT_API_URL"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

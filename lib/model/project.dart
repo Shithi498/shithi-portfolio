@@ -10,6 +10,7 @@ class Project {
 
   final String githubUrl;
   final String? liveUrl;
+  final String? websiteUrl;
 
   final bool isPrivate;
 
@@ -22,6 +23,10 @@ class Project {
     required this.image,
     required this.githubUrl,
     this.liveUrl,
+    this.websiteUrl,
     this.isPrivate = false,
   });
+
+  String get category => subtitle;
+  bool get hasImage => image.isNotEmpty;
 }

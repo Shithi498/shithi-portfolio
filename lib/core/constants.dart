@@ -18,7 +18,7 @@ class AppConstants {
       "https://github.com/Shithi498";
 
   static const String linkedin =
-      "https://www.linkedin.com/in/shithi-roy-696073271/";
+      "https://www.linkedin.com/in/shithiroy498";
 
   static const String location =
       "Dhaka, Bangladesh";
