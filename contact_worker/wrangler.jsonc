@@ -1,0 +1,20 @@
+{
+  "name": "shithi-contact-relay",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-18",
+  "vars": {
+    "ALLOWED_ORIGINS": "https://shithi498.github.io"
+  },
+  "ratelimits": [
+    {
+      "name": "CONTACT_IP_LIMIT",
+      "namespace_id": "1807234501",
+      "simple": { "limit": 3, "period": 60 }
+    },
+    {
+      "name": "CONTACT_GLOBAL_LIMIT",
+      "namespace_id": "1807234502",
+      "simple": { "limit": 30, "period": 60 }
+    }
+  ]
+}

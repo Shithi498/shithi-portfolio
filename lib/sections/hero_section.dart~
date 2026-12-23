@@ -86,7 +86,7 @@ class HeroSection extends StatelessWidget {
                        ),
                      ]),),
                  const SizedBox(height: 40),
-                 const SizedBox(width: 60),
+                 const SizedBox(width: 100),
                  Wrap(
                    spacing: 16,
                    runSpacing: 16,
