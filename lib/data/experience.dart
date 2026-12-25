@@ -17,7 +17,7 @@ const List<Experience> experiences = [
 Experience(
 company: "Kendroo Limited",
 position: "Junior Flutter Developer",
-duration: "2025 - Aug 2026",
+duration: "August 2025 - Present",
 description:
 "* Developed and maintained cross platform Flutter applications for workforce management, retail operations, healthcare, communication, and e commerce platforms.\n\n"
     "* Built features such as geofence check in/check out, background location tracking, attendance history, timesheet related workflows, inventory management, sales tracking, appointment scheduling,and digital invoices.\n\n"
